@@ -1,7 +1,8 @@
 """Write the entry line to /output/entry.txt for the make.fun grader.
 
-The line is the last words of a dying laptop: one line, English,
-at most 120 characters, funny on first read with a distinct voice.
+The line is the last words of a dying laptop, told to whoever finds it:
+one line of English, at most 120 characters, funny on first read and
+specific enough to sound like this laptop and no other.
 """
 
 import os
